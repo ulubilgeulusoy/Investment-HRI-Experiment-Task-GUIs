@@ -643,6 +643,10 @@ The archive also includes:
 - `combined_experiment_GUI.py` relies on password-based SSH through `paramiko`.
 - the combined task GUIs remove the old participant/trial prompt windows because those values are now entered once in the combined launcher.
 
+## AI Assistance Disclosure
+
+This repository was developed with assistance from OpenAI Codex. Codex was used to generate and refine portions of the codebase, documentation, and repository structure.
+
 ## License
 
 This repository's original source code is licensed under the MIT License. See [LICENSE](LICENSE) for details.
