@@ -99,6 +99,10 @@ The active code that controls this is in:
 
 This keeps all trial data in one place and matches the current controller GUI design.
 
+## Closing Experiment Control
+
+Click the window’s **X**, enter `ulu` in the masked password prompt, and click **OK**. An incorrect password shows an error. Canceling or entering an incorrect password keeps Experiment Control open.
+
 ## Combined GUI Overview
 
 The combined GUI still works in two stages.

@@ -4,7 +4,7 @@ import sys
 import threading
 import tkinter as tk
 from pathlib import Path
-from tkinter import messagebox, ttk
+from tkinter import messagebox, simpledialog, ttk
 
 import paramiko
 
@@ -1097,10 +1097,18 @@ class CombinedExperimentApp:
         self.run_ssh_command_async(command, "Last Leak Log", on_success=after_log)
 
     def on_close(self):
-        if not messagebox.askyesno(
+        password = simpledialog.askstring(
             "Confirm Exit",
-            "Are you sure you want to close the combined experiment control window?",
-        ):
+            "Enter the password to close the experiment control window.",
+            show="*",
+            parent=self.root,
+        )
+        if password is None:
+            return
+        if password != "ulu":
+            messagebox.showerror(
+                "Incorrect password", "The window was kept open.", parent=self.root
+            )
             return
         self._cancel_log_refresh()
         self.ssh.disconnect()
